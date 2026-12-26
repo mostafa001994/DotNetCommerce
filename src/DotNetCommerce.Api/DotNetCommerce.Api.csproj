@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="../DotNetCommerce.Application/DotNetCommerce.Application.csproj" />
+    <ProjectReference Include="../DotNetCommerce.Infrastructure/DotNetCommerce.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

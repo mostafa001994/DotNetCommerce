@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../DotNetCommerce.Application/DotNetCommerce.Application.csproj" />
+    <ProjectReference Include="../DotNetCommerce.Domain/DotNetCommerce.Domain.csproj" />
+    <ProjectReference Include="../DotNetCommerce.Shared/DotNetCommerce.Shared.csproj" />
+  </ItemGroup>
+</Project>
